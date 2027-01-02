@@ -12,7 +12,7 @@ So enjoy it, just like gazing at the night sky and its brilliant stars. Warm reg
 
 <div align="center">
 
-**# Card Hi-Lo CLI**
+# Card Hi-Lo CLI
 
 **A Classic Higher-or-Lower Card Game Built with C++**
 
